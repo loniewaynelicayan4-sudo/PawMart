@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Small pet supplies">
+  <rect width="400" height="300" fill="#e9dcf5"/>
+  <circle cx="340" cy="45" r="88" fill="#f2e9fa"/>
+  <circle cx="50" cy="265" r="80" fill="#dccaed"/>
+  <g stroke="#2f6b57" stroke-width="6" stroke-linejoin="round" fill="#fffdf8">
+    <ellipse cx="165" cy="85" rx="24" ry="62" transform="rotate(-10 165 85)"/>
+    <ellipse cx="235" cy="85" rx="24" ry="62" transform="rotate(10 235 85)"/>
+    <ellipse cx="200" cy="185" rx="85" ry="72"/>
+  </g>
+  <g fill="#f4a99a"><ellipse cx="165" cy="88" rx="10" ry="38" transform="rotate(-10 165 88)"/><ellipse cx="235" cy="88" rx="10" ry="38" transform="rotate(10 235 88)"/></g>
+  <g fill="#2f6b57"><circle cx="170" cy="175" r="8"/><circle cx="230" cy="175" r="8"/></g>
+  <ellipse cx="200" cy="196" rx="10" ry="7" fill="#f08a24"/>
+  <path d="M200 203 Q200 218 184 220 M200 203 Q200 218 216 220" fill="none" stroke="#2f6b57" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#f4a99a" opacity=".8"><ellipse cx="146" cy="200" rx="14" ry="9"/><ellipse cx="254" cy="200" rx="14" ry="9"/></g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Dog supplies">
+  <rect width="400" height="300" fill="#ffe6a8"/>
+  <circle cx="340" cy="50" r="90" fill="#fff0c8"/>
+  <circle cx="40" cy="270" r="80" fill="#ffd98a"/>
+  <g transform="rotate(-22 200 150)">
+    <rect x="95" y="128" width="210" height="44" rx="8" fill="#fffdf8" stroke="#2f6b57" stroke-width="6"/>
+    <g fill="#fffdf8" stroke="#2f6b57" stroke-width="6">
+      <circle cx="92" cy="122" r="28"/><circle cx="92" cy="178" r="28"/>
+      <circle cx="308" cy="122" r="28"/><circle cx="308" cy="178" r="28"/>
+    </g>
+    <rect x="97" y="131" width="206" height="38" fill="#fffdf8"/>
+  </g>
+  <g fill="#f08a24" opacity=".9">
+    <circle cx="70" cy="60" r="9"/><circle cx="92" cy="46" r="7"/><circle cx="50" cy="42" r="7"/><ellipse cx="70" cy="76" rx="13" ry="10"/>
+  </g>
+</svg>

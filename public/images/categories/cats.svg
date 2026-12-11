@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Cat supplies">
+  <rect width="400" height="300" fill="#fbd9d0"/>
+  <circle cx="60" cy="40" r="90" fill="#fde7e1"/>
+  <circle cx="360" cy="270" r="85" fill="#f7c4b8"/>
+  <g stroke="#2f6b57" stroke-width="6" stroke-linejoin="round" fill="#fffdf8">
+    <path d="M122 120 L132 52 L182 96 Z"/>
+    <path d="M278 120 L268 52 L218 96 Z"/>
+    <ellipse cx="200" cy="165" rx="95" ry="80"/>
+  </g>
+  <path d="M138 78 L150 100 L136 108 Z M262 78 L250 100 L264 108 Z" fill="#f4a99a"/>
+  <g fill="#2f6b57"><ellipse cx="165" cy="150" rx="9" ry="13"/><ellipse cx="235" cy="150" rx="9" ry="13"/></g>
+  <path d="M190 178 L210 178 L200 190 Z" fill="#f08a24"/>
+  <path d="M200 190 Q200 206 182 208 M200 190 Q200 206 218 208" fill="none" stroke="#2f6b57" stroke-width="5" stroke-linecap="round"/>
+  <g stroke="#2f6b57" stroke-width="4" stroke-linecap="round">
+    <path d="M140 180 L98 172 M140 192 L98 198"/><path d="M260 180 L302 172 M260 192 L302 198"/>
+  </g>
+</svg>

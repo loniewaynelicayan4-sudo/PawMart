@@ -1,0 +1,33 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+# Render has no managed MySQL, so point DB_* at an external MySQL database (see README).
+services:
+  - type: web
+    name: pawmart
+    runtime: docker
+    plan: free
+    healthCheckPath: /up
+    envVars:
+      - key: APP_NAME
+        value: PawMart
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: APP_KEY            # generate with: php artisan key:generate --show
+        sync: false
+      - key: APP_URL            # e.g. https://pawmart.onrender.com
+        sync: false
+      - key: LOG_CHANNEL
+        value: stderr
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        value: "3306"
+      - key: DB_DATABASE
+        sync: false
+      - key: DB_USERNAME
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: DB_SSL             # "true" for Aiven / TiDB Cloud and most hosted MySQL
+        value: "true"

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Fish and aquatics supplies">
+  <rect width="400" height="300" fill="#d8eeee"/>
+  <circle cx="350" cy="40" r="85" fill="#e8f6f6"/>
+  <path d="M0 250 Q50 225 100 250 T200 250 T300 250 T400 250 V300 H0 Z" fill="#b9e0e0"/>
+  <g stroke="#2f6b57" stroke-width="6" stroke-linejoin="round">
+    <path d="M110 150 Q170 80 250 130 Q290 150 290 150 Q290 150 250 170 Q170 220 110 150 Z" fill="#f08a24"/>
+    <path d="M280 150 L340 105 L330 150 L340 195 Z" fill="#f6a653"/>
+  </g>
+  <circle cx="160" cy="140" r="8" fill="#fffdf8" stroke="#2f6b57" stroke-width="4"/>
+  <circle cx="162" cy="141" r="3" fill="#2f6b57"/>
+  <path d="M215 120 Q225 150 215 180" fill="none" stroke="#fffdf8" stroke-width="5" stroke-linecap="round"/>
+  <g fill="none" stroke="#2f6b57" stroke-width="4"><circle cx="90" cy="100" r="10"/><circle cx="68" cy="75" r="6"/><circle cx="96" cy="56" r="8"/></g>
+</svg>

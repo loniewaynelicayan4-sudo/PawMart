@@ -1,0 +1,1 @@
+<svg viewBox="0 0 64 64" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="16" fill="#f08a24"/><g fill="#fff"><ellipse cx="32" cy="42" rx="13" ry="11"/><ellipse cx="14" cy="29" rx="6" ry="8"/><ellipse cx="25" cy="17" rx="6" ry="8"/><ellipse cx="39" cy="17" rx="6" ry="8"/><ellipse cx="50" cy="29" rx="6" ry="8"/></g></svg>

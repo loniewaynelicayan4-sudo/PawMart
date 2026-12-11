@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Bird supplies">
+  <rect width="400" height="300" fill="#e3f1d2"/>
+  <circle cx="60" cy="50" r="85" fill="#eef7e2"/>
+  <circle cx="350" cy="260" r="90" fill="#d3e8bd"/>
+  <path d="M40 215 H360" stroke="#2f6b57" stroke-width="10" stroke-linecap="round"/>
+  <g stroke="#2f6b57" stroke-width="6" stroke-linejoin="round">
+    <path d="M150 205 Q120 130 190 100 Q260 80 280 150 Q290 200 230 212 Z" fill="#7cc4a4"/>
+    <circle cx="238" cy="102" r="38" fill="#7cc4a4"/>
+    <path d="M272 98 L310 112 L274 124 Z" fill="#f08a24"/>
+    <path d="M150 190 L100 232 L165 214 Z" fill="#2f6b57"/>
+    <path d="M170 160 Q205 140 232 172 Q205 196 170 160 Z" fill="#fffdf8"/>
+  </g>
+  <circle cx="246" cy="96" r="7" fill="#fffdf8" stroke="#2f6b57" stroke-width="4"/><circle cx="248" cy="97" r="3" fill="#2f6b57"/>
+  <g stroke="#2f6b57" stroke-width="5" stroke-linecap="round"><path d="M200 212 V222 M222 210 V222"/></g>
+</svg>
